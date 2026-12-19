@@ -1,0 +1,11 @@
+# Replace with your internal DNS name. Caddy provisions HTTPS using its internal CA.
+meetinghub.company.local {
+    tls internal
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        X-Frame-Options "DENY"
+    }
+    reverse_proxy 127.0.0.1:5001
+}

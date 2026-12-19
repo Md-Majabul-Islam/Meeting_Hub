@@ -1,0 +1,19 @@
+﻿.env
+.env.*
+!.env.example
+.venv/
+.venv_old_copy/
+__pycache__/
+*.pyc
+_backup_before_separation/
+setup_meeting_hub_db.sql
+
+# Private / local-only files
+all pass.txt
+*.before_*
+backups/
+logs/
+linkedin_screenshots/
+Reset_Admin_Password.bat
+*.sql.gz
+*.zip

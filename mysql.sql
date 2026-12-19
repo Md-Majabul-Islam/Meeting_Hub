@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS meeting_hub
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+CREATE USER IF NOT EXISTS 'meeting_hub_app'@'localhost'
+IDENTIFIED BY 'REPLACE_WITH_A_STRONG_PASSWORD';
+
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, INDEX
+ON meeting_hub.*
+TO 'meeting_hub_app'@'localhost';
+
+FLUSH PRIVILEGES;
+
+
+
+USE meeting_hub;
+
+SHOW TABLES;
